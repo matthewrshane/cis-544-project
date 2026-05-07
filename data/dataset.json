@@ -1,0 +1,1217 @@
+[
+    {
+        "file": "data/captures\\capture_1777882581.pcap",
+        "features": {
+            "packet_rate": 6.916204824075175,
+            "syn_ratio": 0.15384615384615385,
+            "unique_dst_ports": 5,
+            "connection_attempt_rate": 0.8924135256871194,
+            "avg_connections_per_dst_port": 1.6,
+            "packet_rate_stddev": 11.160446028522138,
+            "login_request_rate": 0.22310338142177985,
+            "login_fail_ratio": 0.0,
+            "credential_variation": 0.5
+        },
+        "label": "NORMAL"
+    },
+    {
+        "file": "data/captures\\capture_1777882591.pcap",
+        "features": {
+            "packet_rate": 10.382636079420777,
+            "syn_ratio": 0.15384615384615385,
+            "unique_dst_ports": 5,
+            "connection_attempt_rate": 1.5973286276031964,
+            "avg_connections_per_dst_port": 1.6,
+            "packet_rate_stddev": 0.0,
+            "login_request_rate": 0.3993321569007991,
+            "login_fail_ratio": 0.0,
+            "credential_variation": 0.5
+        },
+        "label": "NORMAL"
+    },
+    {
+        "file": "data/captures\\capture_1777882601.pcap",
+        "features": {
+            "packet_rate": 10.38234378615726,
+            "syn_ratio": 0.15384615384615385,
+            "unique_dst_ports": 5,
+            "connection_attempt_rate": 1.5972836594088093,
+            "avg_connections_per_dst_port": 1.6,
+            "packet_rate_stddev": 0.0,
+            "login_request_rate": 0.39932091485220234,
+            "login_fail_ratio": 0.0,
+            "credential_variation": 0.5
+        },
+        "label": "NORMAL"
+    },
+    {
+        "file": "data/captures\\capture_1777882611.pcap",
+        "features": {
+            "packet_rate": 10.381978960919636,
+            "syn_ratio": 0.15384615384615385,
+            "unique_dst_ports": 5,
+            "connection_attempt_rate": 1.5972275324491747,
+            "avg_connections_per_dst_port": 1.6,
+            "packet_rate_stddev": 0.0,
+            "login_request_rate": 0.3993068831122937,
+            "login_fail_ratio": 0.0,
+            "credential_variation": 0.5
+        },
+        "label": "NORMAL"
+    },
+    {
+        "file": "data/captures\\capture_1777882621.pcap",
+        "features": {
+            "packet_rate": 10.383965081121731,
+            "syn_ratio": 0.15384615384615385,
+            "unique_dst_ports": 5,
+            "connection_attempt_rate": 1.5975330894033433,
+            "avg_connections_per_dst_port": 1.6,
+            "packet_rate_stddev": 0.0,
+            "login_request_rate": 0.3993832723508358,
+            "login_fail_ratio": 0.0,
+            "credential_variation": 0.5
+        },
+        "label": "NORMAL"
+    },
+    {
+        "file": "data/captures\\capture_1777882631.pcap",
+        "features": {
+            "packet_rate": 10.382180026203025,
+            "syn_ratio": 0.15384615384615385,
+            "unique_dst_ports": 5,
+            "connection_attempt_rate": 1.5972584655696962,
+            "avg_connections_per_dst_port": 1.6,
+            "packet_rate_stddev": 0.0,
+            "login_request_rate": 0.39931461639242405,
+            "login_fail_ratio": 0.0,
+            "credential_variation": 0.5
+        },
+        "label": "NORMAL"
+    },
+    {
+        "file": "data/captures\\capture_1777882641.pcap",
+        "features": {
+            "packet_rate": 10.381446279209797,
+            "syn_ratio": 0.15384615384615385,
+            "unique_dst_ports": 5,
+            "connection_attempt_rate": 1.5971455814168918,
+            "avg_connections_per_dst_port": 1.6,
+            "packet_rate_stddev": 0.0,
+            "login_request_rate": 0.39928639535422294,
+            "login_fail_ratio": 0.0,
+            "credential_variation": 0.5
+        },
+        "label": "NORMAL"
+    },
+    {
+        "file": "data/captures\\capture_1777882651.pcap",
+        "features": {
+            "packet_rate": 10.383734917625032,
+            "syn_ratio": 0.15384615384615385,
+            "unique_dst_ports": 5,
+            "connection_attempt_rate": 1.5974976796346203,
+            "avg_connections_per_dst_port": 1.6,
+            "packet_rate_stddev": 0.0,
+            "login_request_rate": 0.3993744199086551,
+            "login_fail_ratio": 0.0,
+            "credential_variation": 0.5
+        },
+        "label": "NORMAL"
+    },
+    {
+        "file": "data/captures\\capture_1777882661.pcap",
+        "features": {
+            "packet_rate": 10.379983240319367,
+            "syn_ratio": 0.15384615384615385,
+            "unique_dst_ports": 5,
+            "connection_attempt_rate": 1.596920498510672,
+            "avg_connections_per_dst_port": 1.6,
+            "packet_rate_stddev": 0.0,
+            "login_request_rate": 0.399230124627668,
+            "login_fail_ratio": 0.0,
+            "credential_variation": 0.5
+        },
+        "label": "NORMAL"
+    },
+    {
+        "file": "data/captures\\capture_1777882671.pcap",
+        "features": {
+            "packet_rate": 10.381054575399896,
+            "syn_ratio": 0.15384615384615385,
+            "unique_dst_ports": 5,
+            "connection_attempt_rate": 1.5970853192922916,
+            "avg_connections_per_dst_port": 1.6,
+            "packet_rate_stddev": 0.0,
+            "login_request_rate": 0.3992713298230729,
+            "login_fail_ratio": 0.0,
+            "credential_variation": 0.5
+        },
+        "label": "NORMAL"
+    },
+    {
+        "file": "data/captures\\capture_1777882682.pcap",
+        "features": {
+            "packet_rate": 10.3842388023458,
+            "syn_ratio": 0.15384615384615385,
+            "unique_dst_ports": 5,
+            "connection_attempt_rate": 1.5975752003608923,
+            "avg_connections_per_dst_port": 1.6,
+            "packet_rate_stddev": 0.0,
+            "login_request_rate": 0.3993938000902231,
+            "login_fail_ratio": 0.0,
+            "credential_variation": 0.5
+        },
+        "label": "NORMAL"
+    },
+    {
+        "file": "data/captures\\capture_1777882692.pcap",
+        "features": {
+            "packet_rate": 10.38066911796852,
+            "syn_ratio": 0.15384615384615385,
+            "unique_dst_ports": 5,
+            "connection_attempt_rate": 1.597026018149003,
+            "avg_connections_per_dst_port": 1.6,
+            "packet_rate_stddev": 0.0,
+            "login_request_rate": 0.39925650453725076,
+            "login_fail_ratio": 0.0,
+            "credential_variation": 0.5
+        },
+        "label": "NORMAL"
+    },
+    {
+        "file": "data/captures\\capture_1777882702.pcap",
+        "features": {
+            "packet_rate": 10.381274257494331,
+            "syn_ratio": 0.15384615384615385,
+            "unique_dst_ports": 5,
+            "connection_attempt_rate": 1.5971191165375895,
+            "avg_connections_per_dst_port": 1.6,
+            "packet_rate_stddev": 0.0,
+            "login_request_rate": 0.3992797791343974,
+            "login_fail_ratio": 0.0,
+            "credential_variation": 0.5
+        },
+        "label": "NORMAL"
+    },
+    {
+        "file": "data/captures\\capture_1777882712.pcap",
+        "features": {
+            "packet_rate": 10.382843389583053,
+            "syn_ratio": 0.15384615384615385,
+            "unique_dst_ports": 5,
+            "connection_attempt_rate": 1.5973605214743158,
+            "avg_connections_per_dst_port": 1.6,
+            "packet_rate_stddev": 0.0,
+            "login_request_rate": 0.39934013036857896,
+            "login_fail_ratio": 0.0,
+            "credential_variation": 0.5
+        },
+        "label": "NORMAL"
+    },
+    {
+        "file": "data/captures\\capture_1777882722.pcap",
+        "features": {
+            "packet_rate": 10.38198517931685,
+            "syn_ratio": 0.15384615384615385,
+            "unique_dst_ports": 5,
+            "connection_attempt_rate": 1.5972284891256692,
+            "avg_connections_per_dst_port": 1.6,
+            "packet_rate_stddev": 0.0,
+            "login_request_rate": 0.3993071222814173,
+            "login_fail_ratio": 0.0,
+            "credential_variation": 0.5
+        },
+        "label": "NORMAL"
+    },
+    {
+        "file": "data/captures\\capture_1777882732.pcap",
+        "features": {
+            "packet_rate": 10.381429698555225,
+            "syn_ratio": 0.15384615384615385,
+            "unique_dst_ports": 5,
+            "connection_attempt_rate": 1.5971430305469576,
+            "avg_connections_per_dst_port": 1.6,
+            "packet_rate_stddev": 0.0,
+            "login_request_rate": 0.3992857576367394,
+            "login_fail_ratio": 0.0,
+            "credential_variation": 0.5
+        },
+        "label": "NORMAL"
+    },
+    {
+        "file": "data/captures\\capture_1777882742.pcap",
+        "features": {
+            "packet_rate": 10.385294423096894,
+            "syn_ratio": 0.15384615384615385,
+            "unique_dst_ports": 5,
+            "connection_attempt_rate": 1.5977376035533684,
+            "avg_connections_per_dst_port": 1.6,
+            "packet_rate_stddev": 0.0,
+            "login_request_rate": 0.3994344008883421,
+            "login_fail_ratio": 0.0,
+            "credential_variation": 0.5
+        },
+        "label": "NORMAL"
+    },
+    {
+        "file": "data/captures\\capture_1777882752.pcap",
+        "features": {
+            "packet_rate": 10.381419335673012,
+            "syn_ratio": 0.15384615384615385,
+            "unique_dst_ports": 5,
+            "connection_attempt_rate": 1.5971414362573866,
+            "avg_connections_per_dst_port": 1.6,
+            "packet_rate_stddev": 0.0,
+            "login_request_rate": 0.39928535906434665,
+            "login_fail_ratio": 0.0,
+            "credential_variation": 0.5
+        },
+        "label": "NORMAL"
+    },
+    {
+        "file": "data/captures\\capture_1777882762.pcap",
+        "features": {
+            "packet_rate": 10.381939577910268,
+            "syn_ratio": 0.15384615384615385,
+            "unique_dst_ports": 5,
+            "connection_attempt_rate": 1.5972214735246566,
+            "avg_connections_per_dst_port": 1.6,
+            "packet_rate_stddev": 0.0,
+            "login_request_rate": 0.39930536838116415,
+            "login_fail_ratio": 0.0,
+            "credential_variation": 0.5
+        },
+        "label": "NORMAL"
+    },
+    {
+        "file": "data/captures\\capture_1777882772.pcap",
+        "features": {
+            "packet_rate": 10.382501332254618,
+            "syn_ratio": 0.15384615384615385,
+            "unique_dst_ports": 5,
+            "connection_attempt_rate": 1.5973078972699413,
+            "avg_connections_per_dst_port": 1.6,
+            "packet_rate_stddev": 0.0,
+            "login_request_rate": 0.3993269743174853,
+            "login_fail_ratio": 0.0,
+            "credential_variation": 0.5
+        },
+        "label": "NORMAL"
+    },
+    {
+        "file": "data/captures\\capture_1777882782.pcap",
+        "features": {
+            "packet_rate": 10.381369594126381,
+            "syn_ratio": 0.15384615384615385,
+            "unique_dst_ports": 5,
+            "connection_attempt_rate": 1.597133783711751,
+            "avg_connections_per_dst_port": 1.6,
+            "packet_rate_stddev": 0.0,
+            "login_request_rate": 0.39928344592793774,
+            "login_fail_ratio": 0.0,
+            "credential_variation": 0.5
+        },
+        "label": "NORMAL"
+    },
+    {
+        "file": "data/captures\\capture_1777882792.pcap",
+        "features": {
+            "packet_rate": 10.378901768485024,
+            "syn_ratio": 0.15384615384615385,
+            "unique_dst_ports": 5,
+            "connection_attempt_rate": 1.5967541182284652,
+            "avg_connections_per_dst_port": 1.6,
+            "packet_rate_stddev": 0.0,
+            "login_request_rate": 0.3991885295571163,
+            "login_fail_ratio": 0.0,
+            "credential_variation": 0.5
+        },
+        "label": "NORMAL"
+    },
+    {
+        "file": "data/captures\\capture_1777882802.pcap",
+        "features": {
+            "packet_rate": 10.385035164328203,
+            "syn_ratio": 0.15384615384615385,
+            "unique_dst_ports": 5,
+            "connection_attempt_rate": 1.5976977175889544,
+            "avg_connections_per_dst_port": 1.6,
+            "packet_rate_stddev": 0.0,
+            "login_request_rate": 0.3994244293972386,
+            "login_fail_ratio": 0.0,
+            "credential_variation": 0.5
+        },
+        "label": "NORMAL"
+    },
+    {
+        "file": "data/captures\\capture_1777882812.pcap",
+        "features": {
+            "packet_rate": 10.383510984556525,
+            "syn_ratio": 0.15384615384615385,
+            "unique_dst_ports": 5,
+            "connection_attempt_rate": 1.5974632283933115,
+            "avg_connections_per_dst_port": 1.6,
+            "packet_rate_stddev": 0.0,
+            "login_request_rate": 0.39936580709832786,
+            "login_fail_ratio": 0.0,
+            "credential_variation": 0.5
+        },
+        "label": "NORMAL"
+    },
+    {
+        "file": "data/captures\\capture_1777882822.pcap",
+        "features": {
+            "packet_rate": 10.380306482541323,
+            "syn_ratio": 0.15384615384615385,
+            "unique_dst_ports": 5,
+            "connection_attempt_rate": 1.5969702280832805,
+            "avg_connections_per_dst_port": 1.6,
+            "packet_rate_stddev": 0.0,
+            "login_request_rate": 0.3992425570208201,
+            "login_fail_ratio": 0.0,
+            "credential_variation": 0.5
+        },
+        "label": "NORMAL"
+    },
+    {
+        "file": "data/captures\\capture_1777882832.pcap",
+        "features": {
+            "packet_rate": 10.384804953392196,
+            "syn_ratio": 0.15384615384615385,
+            "unique_dst_ports": 5,
+            "connection_attempt_rate": 1.5976623005218764,
+            "avg_connections_per_dst_port": 1.6,
+            "packet_rate_stddev": 0.0,
+            "login_request_rate": 0.3994155751304691,
+            "login_fail_ratio": 0.0,
+            "credential_variation": 0.5
+        },
+        "label": "NORMAL"
+    },
+    {
+        "file": "data/captures\\capture_1777882843.pcap",
+        "features": {
+            "packet_rate": 10.383255961436587,
+            "syn_ratio": 0.15384615384615385,
+            "unique_dst_ports": 5,
+            "connection_attempt_rate": 1.5974239940671673,
+            "avg_connections_per_dst_port": 1.6,
+            "packet_rate_stddev": 0.0,
+            "login_request_rate": 0.3993559985167918,
+            "login_fail_ratio": 0.0,
+            "credential_variation": 0.5
+        },
+        "label": "NORMAL"
+    },
+    {
+        "file": "data/captures\\capture_1777882853.pcap",
+        "features": {
+            "packet_rate": 10.382638152481421,
+            "syn_ratio": 0.15384615384615385,
+            "unique_dst_ports": 5,
+            "connection_attempt_rate": 1.597328946535603,
+            "avg_connections_per_dst_port": 1.6,
+            "packet_rate_stddev": 0.0,
+            "login_request_rate": 0.3993322366339008,
+            "login_fail_ratio": 0.0,
+            "credential_variation": 0.5
+        },
+        "label": "NORMAL"
+    },
+    {
+        "file": "data/captures\\capture_1777882863.pcap",
+        "features": {
+            "packet_rate": 10.386964359728541,
+            "syn_ratio": 0.15384615384615385,
+            "unique_dst_ports": 5,
+            "connection_attempt_rate": 1.5979945168813139,
+            "avg_connections_per_dst_port": 1.6,
+            "packet_rate_stddev": 0.0,
+            "login_request_rate": 0.39949862922032847,
+            "login_fail_ratio": 0.0,
+            "credential_variation": 0.5
+        },
+        "label": "NORMAL"
+    },
+    {
+        "file": "data/captures\\capture_1777882873.pcap",
+        "features": {
+            "packet_rate": 10.381614161320302,
+            "syn_ratio": 0.15384615384615385,
+            "unique_dst_ports": 5,
+            "connection_attempt_rate": 1.5971714094338927,
+            "avg_connections_per_dst_port": 1.6,
+            "packet_rate_stddev": 0.0,
+            "login_request_rate": 0.39929285235847317,
+            "login_fail_ratio": 0.0,
+            "credential_variation": 0.5
+        },
+        "label": "NORMAL"
+    },
+    {
+        "file": "data/captures\\capture_1777882883.pcap",
+        "features": {
+            "packet_rate": 10.383770167228622,
+            "syn_ratio": 0.15384615384615385,
+            "unique_dst_ports": 5,
+            "connection_attempt_rate": 1.5975031026505573,
+            "avg_connections_per_dst_port": 1.6,
+            "packet_rate_stddev": 0.0,
+            "login_request_rate": 0.3993757756626393,
+            "login_fail_ratio": 0.0,
+            "credential_variation": 0.5
+        },
+        "label": "NORMAL"
+    },
+    {
+        "file": "data/captures\\capture_1777882893.pcap",
+        "features": {
+            "packet_rate": 10.381303272805678,
+            "syn_ratio": 0.15384615384615385,
+            "unique_dst_ports": 5,
+            "connection_attempt_rate": 1.5971235804316426,
+            "avg_connections_per_dst_port": 1.6,
+            "packet_rate_stddev": 0.0,
+            "login_request_rate": 0.39928089510791065,
+            "login_fail_ratio": 0.0,
+            "credential_variation": 0.5
+        },
+        "label": "NORMAL"
+    },
+    {
+        "file": "data/captures\\capture_1777882903.pcap",
+        "features": {
+            "packet_rate": 10.380662901147742,
+            "syn_ratio": 0.15384615384615385,
+            "unique_dst_ports": 5,
+            "connection_attempt_rate": 1.5970250617150372,
+            "avg_connections_per_dst_port": 1.6,
+            "packet_rate_stddev": 0.0,
+            "login_request_rate": 0.3992562654287593,
+            "login_fail_ratio": 0.0,
+            "credential_variation": 0.5
+        },
+        "label": "NORMAL"
+    },
+    {
+        "file": "data/captures\\capture_1777882913.pcap",
+        "features": {
+            "packet_rate": 10.381630742564107,
+            "syn_ratio": 0.15384615384615385,
+            "unique_dst_ports": 5,
+            "connection_attempt_rate": 1.5971739603944781,
+            "avg_connections_per_dst_port": 1.6,
+            "packet_rate_stddev": 0.0,
+            "login_request_rate": 0.39929349009861953,
+            "login_fail_ratio": 0.0,
+            "credential_variation": 0.5
+        },
+        "label": "NORMAL"
+    },
+    {
+        "file": "data/captures\\capture_1777882923.pcap",
+        "features": {
+            "packet_rate": 10.382791561266357,
+            "syn_ratio": 0.15384615384615385,
+            "unique_dst_ports": 5,
+            "connection_attempt_rate": 1.5973525478871318,
+            "avg_connections_per_dst_port": 1.6,
+            "packet_rate_stddev": 0.0,
+            "login_request_rate": 0.39933813697178294,
+            "login_fail_ratio": 0.0,
+            "credential_variation": 0.5
+        },
+        "label": "NORMAL"
+    },
+    {
+        "file": "data/captures\\capture_1777882933.pcap",
+        "features": {
+            "packet_rate": 10.382971926041293,
+            "syn_ratio": 0.15384615384615385,
+            "unique_dst_ports": 5,
+            "connection_attempt_rate": 1.5973802963140449,
+            "avg_connections_per_dst_port": 1.6,
+            "packet_rate_stddev": 0.0,
+            "login_request_rate": 0.3993450740785112,
+            "login_fail_ratio": 0.0,
+            "credential_variation": 0.5
+        },
+        "label": "NORMAL"
+    },
+    {
+        "file": "data/captures\\capture_1777882943.pcap",
+        "features": {
+            "packet_rate": 10.382318910894746,
+            "syn_ratio": 0.15384615384615385,
+            "unique_dst_ports": 5,
+            "connection_attempt_rate": 1.5972798324453457,
+            "avg_connections_per_dst_port": 1.6,
+            "packet_rate_stddev": 0.0,
+            "login_request_rate": 0.3993199581113364,
+            "login_fail_ratio": 0.0,
+            "credential_variation": 0.5
+        },
+        "label": "NORMAL"
+    },
+    {
+        "file": "data/captures\\capture_1777882953.pcap",
+        "features": {
+            "packet_rate": 10.386617881521447,
+            "syn_ratio": 0.15384615384615385,
+            "unique_dst_ports": 5,
+            "connection_attempt_rate": 1.5979412125417611,
+            "avg_connections_per_dst_port": 1.6,
+            "packet_rate_stddev": 0.0,
+            "login_request_rate": 0.3994853031354403,
+            "login_fail_ratio": 0.0,
+            "credential_variation": 0.5
+        },
+        "label": "NORMAL"
+    },
+    {
+        "file": "data/captures\\capture_1777882963.pcap",
+        "features": {
+            "packet_rate": 10.375377154935906,
+            "syn_ratio": 0.15384615384615385,
+            "unique_dst_ports": 5,
+            "connection_attempt_rate": 1.5962118699901393,
+            "avg_connections_per_dst_port": 1.6,
+            "packet_rate_stddev": 0.0,
+            "login_request_rate": 0.3990529674975348,
+            "login_fail_ratio": 0.0,
+            "credential_variation": 0.5
+        },
+        "label": "NORMAL"
+    },
+    {
+        "file": "data/captures\\capture_1777882973.pcap",
+        "features": {
+            "packet_rate": 10.374263527042114,
+            "syn_ratio": 0.15384615384615385,
+            "unique_dst_ports": 5,
+            "connection_attempt_rate": 1.5960405426218638,
+            "avg_connections_per_dst_port": 1.6,
+            "packet_rate_stddev": 0.0,
+            "login_request_rate": 0.39901013565546595,
+            "login_fail_ratio": 0.0,
+            "credential_variation": 0.5
+        },
+        "label": "NORMAL"
+    },
+    {
+        "file": "data/captures\\capture_1777882983.pcap",
+        "features": {
+            "packet_rate": 10.384130971050041,
+            "syn_ratio": 0.15384615384615385,
+            "unique_dst_ports": 5,
+            "connection_attempt_rate": 1.5975586109307756,
+            "avg_connections_per_dst_port": 1.6,
+            "packet_rate_stddev": 0.0,
+            "login_request_rate": 0.3993896527326939,
+            "login_fail_ratio": 0.0,
+            "credential_variation": 0.5
+        },
+        "label": "NORMAL"
+    },
+    {
+        "file": "data/captures\\capture_1777882994.pcap",
+        "features": {
+            "packet_rate": 10.3792000830336,
+            "syn_ratio": 0.15384615384615385,
+            "unique_dst_ports": 5,
+            "connection_attempt_rate": 1.5968000127744002,
+            "avg_connections_per_dst_port": 1.6,
+            "packet_rate_stddev": 0.0,
+            "login_request_rate": 0.39920000319360005,
+            "login_fail_ratio": 0.0,
+            "credential_variation": 0.5
+        },
+        "label": "NORMAL"
+    },
+    {
+        "file": "data/captures\\capture_1777883004.pcap",
+        "features": {
+            "packet_rate": 10.382151005990501,
+            "syn_ratio": 0.15384615384615385,
+            "unique_dst_ports": 5,
+            "connection_attempt_rate": 1.5972540009216156,
+            "avg_connections_per_dst_port": 1.6,
+            "packet_rate_stddev": 0.0,
+            "login_request_rate": 0.3993135002304039,
+            "login_fail_ratio": 0.0,
+            "credential_variation": 0.5
+        },
+        "label": "NORMAL"
+    },
+    {
+        "file": "data/captures\\capture_1777883014.pcap",
+        "features": {
+            "packet_rate": 10.376526222379733,
+            "syn_ratio": 0.15384615384615385,
+            "unique_dst_ports": 5,
+            "connection_attempt_rate": 1.596388649596882,
+            "avg_connections_per_dst_port": 1.6,
+            "packet_rate_stddev": 0.0,
+            "login_request_rate": 0.3990971623992205,
+            "login_fail_ratio": 0.0,
+            "credential_variation": 0.5
+        },
+        "label": "NORMAL"
+    },
+    {
+        "file": "data/captures\\capture_1777883024.pcap",
+        "features": {
+            "packet_rate": 10.382789488144452,
+            "syn_ratio": 0.15384615384615385,
+            "unique_dst_ports": 5,
+            "connection_attempt_rate": 1.5973522289453004,
+            "avg_connections_per_dst_port": 1.6,
+            "packet_rate_stddev": 0.0,
+            "login_request_rate": 0.3993380572363251,
+            "login_fail_ratio": 0.0,
+            "credential_variation": 0.5
+        },
+        "label": "NORMAL"
+    },
+    {
+        "file": "data/captures\\capture_1777883034.pcap",
+        "features": {
+            "packet_rate": 10.381075299728595,
+            "syn_ratio": 0.15384615384615385,
+            "unique_dst_ports": 5,
+            "connection_attempt_rate": 1.597088507650553,
+            "avg_connections_per_dst_port": 1.6,
+            "packet_rate_stddev": 0.0,
+            "login_request_rate": 0.39927212691263825,
+            "login_fail_ratio": 0.0,
+            "credential_variation": 0.5
+        },
+        "label": "NORMAL"
+    },
+    {
+        "file": "data/captures\\capture_1777883044.pcap",
+        "features": {
+            "packet_rate": 10.38435907835618,
+            "syn_ratio": 0.15384615384615385,
+            "unique_dst_ports": 5,
+            "connection_attempt_rate": 1.5975937043624893,
+            "avg_connections_per_dst_port": 1.6,
+            "packet_rate_stddev": 0.0,
+            "login_request_rate": 0.3993984260906223,
+            "login_fail_ratio": 0.0,
+            "credential_variation": 0.5
+        },
+        "label": "NORMAL"
+    },
+    {
+        "file": "data/captures\\capture_1777883054.pcap",
+        "features": {
+            "packet_rate": 10.382229775516226,
+            "syn_ratio": 0.15384615384615385,
+            "unique_dst_ports": 5,
+            "connection_attempt_rate": 1.5972661193101887,
+            "avg_connections_per_dst_port": 1.6,
+            "packet_rate_stddev": 0.0,
+            "login_request_rate": 0.3993165298275472,
+            "login_fail_ratio": 0.0,
+            "credential_variation": 0.5
+        },
+        "label": "NORMAL"
+    },
+    {
+        "file": "data/captures\\capture_1777883064.pcap",
+        "features": {
+            "packet_rate": 10.372978391290689,
+            "syn_ratio": 0.15384615384615385,
+            "unique_dst_ports": 5,
+            "connection_attempt_rate": 1.5958428294293365,
+            "avg_connections_per_dst_port": 1.6,
+            "packet_rate_stddev": 0.0,
+            "login_request_rate": 0.39896070735733413,
+            "login_fail_ratio": 0.0,
+            "credential_variation": 0.5
+        },
+        "label": "NORMAL"
+    },
+    {
+        "file": "data/captures\\capture_1777883074.pcap",
+        "features": {
+            "packet_rate": 10.384338340914233,
+            "syn_ratio": 0.15384615384615385,
+            "unique_dst_ports": 5,
+            "connection_attempt_rate": 1.5975905139868052,
+            "avg_connections_per_dst_port": 1.6,
+            "packet_rate_stddev": 0.0,
+            "login_request_rate": 0.3993976284967013,
+            "login_fail_ratio": 0.0,
+            "credential_variation": 0.5
+        },
+        "label": "NORMAL"
+    },
+    {
+        "file": "data/captures\\capture_1777883084.pcap",
+        "features": {
+            "packet_rate": 2961.081499116695,
+            "syn_ratio": 0.49910352953229853,
+            "unique_dst_ports": 9739,
+            "connection_attempt_rate": 1477.4321219795133,
+            "avg_connections_per_dst_port": 1.0004107197864258,
+            "packet_rate_stddev": 6166.566292516444,
+            "login_request_rate": 0.30328073939844263,
+            "login_fail_ratio": 0.0,
+            "credential_variation": 0.5
+        },
+        "label": "PORT_SCAN"
+    },
+    {
+        "file": "data/captures\\capture_1777883097.pcap",
+        "features": {
+            "packet_rate": 2096.5863422038,
+            "syn_ratio": 0.49901414004844796,
+            "unique_dst_ports": 8854,
+            "connection_attempt_rate": 1046.1083658672485,
+            "avg_connections_per_dst_port": 1.0004517732098486,
+            "packet_rate_stddev": 5793.846320666436,
+            "login_request_rate": 0.2361951605028784,
+            "login_fail_ratio": 0.0,
+            "credential_variation": 0.5
+        },
+        "label": "PORT_SCAN"
+    },
+    {
+        "file": "data/captures\\capture_1777883109.pcap",
+        "features": {
+            "packet_rate": 3356.2853583876818,
+            "syn_ratio": 0.4995317578361703,
+            "unique_dst_ports": 9068,
+            "connection_attempt_rate": 1676.3864296259705,
+            "avg_connections_per_dst_port": 1.0,
+            "packet_rate_stddev": 5094.52741238631,
+            "login_request_rate": 0.18486837556528127,
+            "login_fail_ratio": 0.0,
+            "credential_variation": 1.0
+        },
+        "label": "PORT_SCAN"
+    },
+    {
+        "file": "data/captures\\capture_1777883121.pcap",
+        "features": {
+            "packet_rate": 2341.093371182848,
+            "syn_ratio": 0.49912918758323943,
+            "unique_dst_ports": 9738,
+            "connection_attempt_rate": 1168.3883327599708,
+            "avg_connections_per_dst_port": 1.0006161429451632,
+            "packet_rate_stddev": 8422.968775912683,
+            "login_request_rate": 0.23981698127257203,
+            "login_fail_ratio": 0.0,
+            "credential_variation": 0.5
+        },
+        "label": "PORT_SCAN"
+    },
+    {
+        "file": "data/captures\\capture_1777883134.pcap",
+        "features": {
+            "packet_rate": 3014.3916331618325,
+            "syn_ratio": 0.49953836684448094,
+            "unique_dst_ports": 9739,
+            "connection_attempt_rate": 1505.4953905314403,
+            "avg_connections_per_dst_port": 1.0,
+            "packet_rate_stddev": 5457.97059354482,
+            "login_request_rate": 0.1545841863159914,
+            "login_fail_ratio": 0.0,
+            "credential_variation": 1.0
+        },
+        "label": "PORT_SCAN"
+    },
+    {
+        "file": "data/captures\\capture_1777883146.pcap",
+        "features": {
+            "packet_rate": 2007.2554698955207,
+            "syn_ratio": 0.49898602974312756,
+            "unique_dst_ports": 8855,
+            "connection_attempt_rate": 1001.4796075439069,
+            "avg_connections_per_dst_port": 1.0003387916431394,
+            "packet_rate_stddev": 5794.265850821827,
+            "login_request_rate": 0.22611867408984124,
+            "login_fail_ratio": 0.0,
+            "credential_variation": 0.5
+        },
+        "label": "PORT_SCAN"
+    },
+    {
+        "file": "data/captures\\capture_1777883159.pcap",
+        "features": {
+            "packet_rate": 3898.2914126574274,
+            "syn_ratio": 0.49907796332342996,
+            "unique_dst_ports": 9740,
+            "connection_attempt_rate": 1945.352040233626,
+            "avg_connections_per_dst_port": 1.0003080082135523,
+            "packet_rate_stddev": 6539.589666026455,
+            "login_request_rate": 0.3993332731671202,
+            "login_fail_ratio": 0.0,
+            "credential_variation": 0.5
+        },
+        "label": "PORT_SCAN"
+    },
+    {
+        "file": "data/captures\\capture_1777883171.pcap",
+        "features": {
+            "packet_rate": 2387.635949354333,
+            "syn_ratio": 0.49907796332342996,
+            "unique_dst_ports": 9740,
+            "connection_attempt_rate": 1191.4944199221095,
+            "avg_connections_per_dst_port": 1.0003080082135523,
+            "packet_rate_stddev": 7436.370283949018,
+            "login_request_rate": 0.24458471105862867,
+            "login_fail_ratio": 0.0,
+            "credential_variation": 0.5
+        },
+        "label": "PORT_SCAN"
+    },
+    {
+        "file": "data/captures\\capture_1777883184.pcap",
+        "features": {
+            "packet_rate": 2819.2777244192544,
+            "syn_ratio": 0.49898602974312756,
+            "unique_dst_ports": 8856,
+            "connection_attempt_rate": 1406.4632846871905,
+            "avg_connections_per_dst_port": 1.0002258355916893,
+            "packet_rate_stddev": 7657.402888708416,
+            "login_request_rate": 0.3175577522436646,
+            "login_fail_ratio": 0.0,
+            "credential_variation": 0.5
+        },
+        "label": "PORT_SCAN"
+    },
+    {
+        "file": "data/captures\\capture_1777883196.pcap",
+        "features": {
+            "packet_rate": 2256.1450311595077,
+            "syn_ratio": 0.49907796332342996,
+            "unique_dst_ports": 9740,
+            "connection_attempt_rate": 1125.876922689361,
+            "avg_connections_per_dst_port": 1.0003080082135523,
+            "packet_rate_stddev": 5776.310500656972,
+            "login_request_rate": 0.23111504109398767,
+            "login_fail_ratio": 0.0,
+            "credential_variation": 0.5
+        },
+        "label": "PORT_SCAN"
+    },
+    {
+        "file": "data/captures\\capture_1777883209.pcap",
+        "features": {
+            "packet_rate": 4431.92683170571,
+            "syn_ratio": 0.682856343805351,
+            "unique_dst_ports": 10687,
+            "connection_attempt_rate": 3024.8654261804822,
+            "avg_connections_per_dst_port": 2.0562365490783194,
+            "packet_rate_stddev": 4265.933131728039,
+            "login_request_rate": 0.13765030380798554,
+            "login_fail_ratio": 0.0,
+            "credential_variation": 1.0
+        },
+        "label": "SYN_FLOOD"
+    },
+    {
+        "file": "data/captures\\capture_1777883224.pcap",
+        "features": {
+            "packet_rate": 3009.2792111242015,
+            "syn_ratio": 0.6701516360734238,
+            "unique_dst_ports": 7997,
+            "connection_attempt_rate": 2016.0298018038868,
+            "avg_connections_per_dst_port": 2.1000375140677754,
+            "packet_rate_stddev": 5112.74728008338,
+            "login_request_rate": 0.12004464700511414,
+            "login_fail_ratio": 0.0,
+            "credential_variation": 1.0
+        },
+        "label": "SYN_FLOOD"
+    },
+    {
+        "file": "data/captures\\capture_1777883237.pcap",
+        "features": {
+            "packet_rate": 3300.955990727576,
+            "syn_ratio": 0.6954834040593441,
+            "unique_dst_ports": 9886,
+            "connection_attempt_rate": 2295.30707304596,
+            "avg_connections_per_dst_port": 2.138579809832086,
+            "packet_rate_stddev": 5004.023179839897,
+            "login_request_rate": 0.1085662223557828,
+            "login_fail_ratio": 0.0,
+            "credential_variation": 1.0
+        },
+        "label": "SYN_FLOOD"
+    },
+    {
+        "file": "data/captures\\capture_1777883251.pcap",
+        "features": {
+            "packet_rate": 10.38245987229175,
+            "syn_ratio": 0.15384615384615385,
+            "unique_dst_ports": 5,
+            "connection_attempt_rate": 1.5973015188141155,
+            "avg_connections_per_dst_port": 1.6,
+            "packet_rate_stddev": 0.0,
+            "login_request_rate": 0.3993253797035289,
+            "login_fail_ratio": 0.0,
+            "credential_variation": 0.5
+        },
+        "label": "NORMAL"
+    },
+    {
+        "file": "data/captures\\capture_1777883261.pcap",
+        "features": {
+            "packet_rate": 4467.539864906502,
+            "syn_ratio": 0.6711609556059523,
+            "unique_dst_ports": 10457,
+            "connection_attempt_rate": 2998.4383249383354,
+            "avg_connections_per_dst_port": 2.065984507985082,
+            "packet_rate_stddev": 2731.723258162084,
+            "login_request_rate": 0.27758177420277125,
+            "login_fail_ratio": 0.0,
+            "credential_variation": 0.5
+        },
+        "label": "SYN_FLOOD"
+    },
+    {
+        "file": "data/captures\\capture_1777883276.pcap",
+        "features": {
+            "packet_rate": 1692.849219494056,
+            "syn_ratio": 0.6674927204014621,
+            "unique_dst_ports": 5207,
+            "connection_attempt_rate": 1129.8245363828878,
+            "avg_connections_per_dst_port": 2.069137699251008,
+            "packet_rate_stddev": 5586.055767713029,
+            "login_request_rate": 0.20973167558620529,
+            "login_fail_ratio": 0.0,
+            "credential_variation": 0.5
+        },
+        "label": "SYN_FLOOD"
+    },
+    {
+        "file": "data/captures\\capture_1777883289.pcap",
+        "features": {
+            "packet_rate": 6163.918916217448,
+            "syn_ratio": 0.659159796314258,
+            "unique_dst_ports": 8783,
+            "connection_attempt_rate": 4063.0075373114946,
+            "avg_connections_per_dst_port": 2.4760332460434933,
+            "packet_rate_stddev": 5325.808785735949,
+            "login_request_rate": 0.18683071399786152,
+            "login_fail_ratio": 0.0,
+            "credential_variation": 1.0
+        },
+        "label": "SYN_FLOOD"
+    },
+    {
+        "file": "data/captures\\capture_1777883304.pcap",
+        "features": {
+            "packet_rate": 2677.3929891547787,
+            "syn_ratio": 0.6716392893060678,
+            "unique_dst_ports": 5834,
+            "connection_attempt_rate": 1797.8405274622721,
+            "avg_connections_per_dst_port": 2.060507370586219,
+            "packet_rate_stddev": 3691.053899483031,
+            "login_request_rate": 0.14955831690061328,
+            "login_fail_ratio": 0.0,
+            "credential_variation": 1.0
+        },
+        "label": "SYN_FLOOD"
+    },
+    {
+        "file": "data/captures\\capture_1777883317.pcap",
+        "features": {
+            "packet_rate": 3545.9681086371797,
+            "syn_ratio": 0.6611085235211923,
+            "unique_dst_ports": 9857,
+            "connection_attempt_rate": 2344.1241655849412,
+            "avg_connections_per_dst_port": 2.1599878259105205,
+            "packet_rate_stddev": 4927.272557626872,
+            "login_request_rate": 0.11009929855736889,
+            "login_fail_ratio": 0.0,
+            "credential_variation": 1.0
+        },
+        "label": "SYN_FLOOD"
+    },
+    {
+        "file": "data/captures\\capture_1777883332.pcap",
+        "features": {
+            "packet_rate": 2614.1474067155805,
+            "syn_ratio": 0.664566803556477,
+            "unique_dst_ports": 7985,
+            "connection_attempt_rate": 1735.68391392349,
+            "avg_connections_per_dst_port": 2.087413901064496,
+            "packet_rate_stddev": 5032.029367517201,
+            "login_request_rate": 0.20826540843814376,
+            "login_fail_ratio": 0.0,
+            "credential_variation": 0.5
+        },
+        "label": "SYN_FLOOD"
+    },
+    {
+        "file": "data/captures\\capture_1777883345.pcap",
+        "features": {
+            "packet_rate": 4722.561089840073,
+            "syn_ratio": 0.6914365606431317,
+            "unique_dst_ports": 8711,
+            "connection_attempt_rate": 3265.1231469039676,
+            "avg_connections_per_dst_port": 2.270921822982436,
+            "packet_rate_stddev": 5220.731930379962,
+            "login_request_rate": 0.16505525967566312,
+            "login_fail_ratio": 0.0,
+            "credential_variation": 1.0
+        },
+        "label": "SYN_FLOOD"
+    },
+    {
+        "file": "data/captures\\capture_1777884625.pcap",
+        "features": {
+            "packet_rate": 71.48253479447527,
+            "syn_ratio": 0.16718266253869968,
+            "unique_dst_ports": 55,
+            "connection_attempt_rate": 11.679445927085219,
+            "avg_connections_per_dst_port": 1.9636363636363636,
+            "packet_rate_stddev": 193.93763315962056,
+            "login_request_rate": 2.487289410397778,
+            "login_fail_ratio": 0.8695652173913043,
+            "credential_variation": 0.9565217391304348
+        },
+        "label": "BRUTE_FORCE"
+    },
+    {
+        "file": "data/captures\\capture_1777884635.pcap",
+        "features": {
+            "packet_rate": 88.86916705408385,
+            "syn_ratio": 0.16666666666666666,
+            "unique_dst_ports": 50,
+            "connection_attempt_rate": 14.811527842347306,
+            "avg_connections_per_dst_port": 1.96,
+            "packet_rate_stddev": 240.41630560342617,
+            "login_request_rate": 3.1738988233601373,
+            "login_fail_ratio": 0.8571428571428571,
+            "credential_variation": 0.9523809523809523
+        },
+        "label": "BRUTE_FORCE"
+    },
+    {
+        "file": "data/captures\\capture_1777884645.pcap",
+        "features": {
+            "packet_rate": 101.2935367706217,
+            "syn_ratio": 0.1716867469879518,
+            "unique_dst_ports": 58,
+            "connection_attempt_rate": 17.39075781905252,
+            "avg_connections_per_dst_port": 1.9655172413793103,
+            "packet_rate_stddev": 274.83004849462066,
+            "login_request_rate": 3.5086616652474385,
+            "login_fail_ratio": 0.8695652173913043,
+            "credential_variation": 0.9565217391304348
+        },
+        "label": "BRUTE_FORCE"
+    },
+    {
+        "file": "data/captures\\capture_1777884655.pcap",
+        "features": {
+            "packet_rate": 84.2794453569701,
+            "syn_ratio": 0.175,
+            "unique_dst_ports": 50,
+            "connection_attempt_rate": 14.748902937469769,
+            "avg_connections_per_dst_port": 1.96,
+            "packet_rate_stddev": 227.21697902127727,
+            "login_request_rate": 2.859481181754343,
+            "login_fail_ratio": 0.8421052631578947,
+            "credential_variation": 0.9473684210526315
+        },
+        "label": "BRUTE_FORCE"
+    },
+    {
+        "file": "data/captures\\capture_1777884666.pcap",
+        "features": {
+            "packet_rate": 158.94676601238905,
+            "syn_ratio": 0.16331658291457288,
+            "unique_dst_ports": 66,
+            "connection_attempt_rate": 25.95864269046555,
+            "avg_connections_per_dst_port": 1.9696969696969697,
+            "packet_rate_stddev": 305.1571544120978,
+            "login_request_rate": 5.790774138642315,
+            "login_fail_ratio": 0.896551724137931,
+            "credential_variation": 0.9655172413793104
+        },
+        "label": "BRUTE_FORCE"
+    },
+    {
+        "file": "data/captures\\capture_1777884676.pcap",
+        "features": {
+            "packet_rate": 93.40430745146018,
+            "syn_ratio": 0.16901408450704225,
+            "unique_dst_ports": 49,
+            "connection_attempt_rate": 15.786643512922847,
+            "avg_connections_per_dst_port": 1.9591836734693877,
+            "packet_rate_stddev": 139.1242450313947,
+            "login_request_rate": 3.28888406519226,
+            "login_fail_ratio": 0.85,
+            "credential_variation": 0.95
+        },
+        "label": "BRUTE_FORCE"
+    },
+    {
+        "file": "data/captures\\capture_1777884686.pcap",
+        "features": {
+            "packet_rate": 117.65904512125783,
+            "syn_ratio": 0.17039106145251395,
+            "unique_dst_ports": 62,
+            "connection_attempt_rate": 20.04804958770036,
+            "avg_connections_per_dst_port": 1.967741935483871,
+            "packet_rate_stddev": 204.09366041654067,
+            "login_request_rate": 4.108206882725483,
+            "login_fail_ratio": 0.88,
+            "credential_variation": 0.96
+        },
+        "label": "BRUTE_FORCE"
+    },
+    {
+        "file": "data/captures\\capture_1777884696.pcap",
+        "features": {
+            "packet_rate": 114.59073440083719,
+            "syn_ratio": 0.17073170731707318,
+            "unique_dst_ports": 50,
+            "connection_attempt_rate": 19.564271726972205,
+            "avg_connections_per_dst_port": 1.96,
+            "packet_rate_stddev": 233.81664231235172,
+            "login_request_rate": 3.992708515708613,
+            "login_fail_ratio": 0.85,
+            "credential_variation": 0.95
+        },
+        "label": "BRUTE_FORCE"
+    },
+    {
+        "file": "data/captures\\capture_1777884706.pcap",
+        "features": {
+            "packet_rate": 119.92523751670265,
+            "syn_ratio": 0.16761363636363635,
+            "unique_dst_ports": 60,
+            "connection_attempt_rate": 20.10110515194732,
+            "avg_connections_per_dst_port": 1.9666666666666666,
+            "packet_rate_stddev": 326.0,
+            "login_request_rate": 4.2587087186329065,
+            "login_fail_ratio": 0.88,
+            "credential_variation": 0.96
+        },
+        "label": "BRUTE_FORCE"
+    },
+    {
+        "file": "data/captures\\capture_1777884716.pcap",
+        "features": {
+            "packet_rate": 108.1818189076271,
+            "syn_ratio": 0.16974169741697417,
+            "unique_dst_ports": 47,
+            "connection_attempt_rate": 18.362965571036334,
+            "avg_connections_per_dst_port": 1.9574468085106382,
+            "packet_rate_stddev": 202.4555506771795,
+            "login_request_rate": 3.792351585322721,
+            "login_fail_ratio": 0.8421052631578947,
+            "credential_variation": 0.9473684210526315
+        },
+        "label": "BRUTE_FORCE"
+    }
+]

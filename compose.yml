@@ -1,0 +1,70 @@
+services:
+  server:
+    build: ./server
+    container_name: server
+    networks:
+      - cis_544_net
+    ports:
+      - "5000:5000"
+    env_file:
+      - .env
+
+  client:
+    build: ./client
+    container_name: client
+    networks:
+      - cis_544_net
+    depends_on:
+      - server
+    env_file:
+      - .env
+
+  attacker:
+    build: ./attacker
+    image: attacker:latest
+    working_dir: /app
+    networks:
+      - cis_544_net
+    depends_on:
+      - server
+    volumes:
+      - ./data:/data
+    cap_add:
+      - NET_ADMIN
+      - NET_RAW
+    stdin_open: true
+    tty: true
+    env_file:
+      - attack.env
+
+  attacker-auto:
+    image: attacker:latest
+    networks:
+      - cis_544_net
+    depends_on:
+      - server
+    volumes:
+      - ./data:/data
+    command: ./scripts/auto.sh
+    cap_add:
+      - NET_ADMIN
+      - NET_RAW
+    restart: unless-stopped
+    env_file:
+      - attack.env
+
+  monitor:
+    build: ./monitor
+    container_name: monitor
+    cap_add:
+      - NET_ADMIN
+      - NET_RAW
+    volumes:
+      - ./data:/data
+    env_file:
+      - .env
+    network_mode: "service:server"
+
+networks:
+  cis_544_net:
+    driver: bridge

@@ -1,0 +1,4 @@
+data/captures
+data/logs
+*.pyc
+.vscode
